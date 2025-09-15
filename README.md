@@ -1,0 +1,1 @@
+The code in this repository is used for the paper "A retrospective attractor of hippocampal CA1 representation during novelty encoding in an App knock-in rat model of Alzheimer’s disease". If you have any questions, please contact the authors of the paper.
